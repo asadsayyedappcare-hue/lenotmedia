@@ -1,0 +1,77 @@
+/* Liquid glass: a translucent shell, specular edges and a lime tint. */
+header{
+  position:relative;
+  top:auto;
+  isolation:isolate;
+  background:linear-gradient(120deg,#ffffff18,#ffffff04 44%,#c6f43208),#0b0b0c9c;
+  border:1px solid #ffffff30;
+  border-radius:999px;
+  -webkit-backdrop-filter:blur(28px) saturate(165%);
+  backdrop-filter:blur(28px) saturate(165%);
+  box-shadow:inset 0 1px 0 #ffffff38,inset 0 -1px 0 #ffffff0d,0 16px 45px #0005,0 2px 8px #0003;
+}
+header::before{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;
+  background:radial-gradient(ellipse at 15% 0,#ffffff17,transparent 58%),radial-gradient(ellipse at 90% 100%,#c6f4320c,transparent 50%);
+}
+header .brand{position:relative}
+header nav a{color:#eeeeef;text-shadow:0 1px 5px #0008}
+header nav a:hover{color:var(--lime)}
+.button{
+  position:relative;isolation:isolate;overflow:hidden;
+  border-radius:999px;
+  border:1px solid #ecffb3a6;
+  background:linear-gradient(165deg,#f3ffd4a6 0%,#c6f432c7 42%,#a8d31cba 100%);
+  color:#101507;
+  -webkit-backdrop-filter:blur(18px) saturate(170%);
+  backdrop-filter:blur(18px) saturate(170%);
+  box-shadow:inset 0 1px 1px #ffffffcf,inset 0 -1px 2px #4f710861,0 7px 24px #0004,0 0 26px #c6f43219;
+  text-shadow:0 1px 0 #ffffff28;
+  transition:background .25s,border-color .25s,box-shadow .25s,transform .25s;
+}
+.button::before{
+  content:"";position:absolute;inset:1px 1px 48%;border-radius:999px 999px 50% 50%;z-index:-1;pointer-events:none;
+  background:linear-gradient(180deg,#ffffff58,#ffffff05);
+}
+.button::after{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;
+  background:radial-gradient(ellipse at 5% 50%,#ffffff55,transparent 28%),radial-gradient(ellipse at 95% 100%,#eeffb746,transparent 35%);
+}
+.button:hover{
+  background:linear-gradient(165deg,#f7ffe6cc,#d4ff5de6 45%,#bce62ad9);
+  border-color:#f2ffd0e6;
+  box-shadow:inset 0 1px 1px #fff,inset 0 -1px 2px #4f710861,0 10px 30px #0005,0 0 35px #c6f4322e;
+  color:#101507;transform:translateY(-2px);
+}
+.button:active{transform:translateY(0) scale(.985)}
+.button.small{border-radius:999px}
+.button:focus-visible{outline:2px solid #fff;outline-offset:5px}
+.menu,dialog .close{
+  background:linear-gradient(145deg,#ffffff20,#ffffff08),#0b0b0c66;
+  border:1px solid #ffffff30;border-radius:50%;
+  -webkit-backdrop-filter:blur(15px);backdrop-filter:blur(15px);
+  box-shadow:inset 0 1px 0 #ffffff2b,0 4px 15px #0003;
+}
+.final-cta{
+  background:radial-gradient(ellipse at 50% 0,#c6f43220,transparent 75%),linear-gradient(135deg,#ffffff09,#ffffff02),#0b0b0c80;
+  border-color:#e7ffb04a;
+  -webkit-backdrop-filter:blur(22px) saturate(140%);backdrop-filter:blur(22px) saturate(140%);
+  box-shadow:inset 0 1px 0 #ffffff26,0 20px 60px #0003;
+}
+@media(max-width:720px){
+  header{border-radius:30px;padding-left:15px;padding-right:13px}
+  header>.button{border-radius:999px}
+  header nav{background:linear-gradient(135deg,#ffffff12,#ffffff04),#101012eb;border:1px solid #ffffff30;border-radius:22px;box-shadow:inset 0 1px 0 #ffffff21,0 20px 45px #0007;-webkit-backdrop-filter:blur(28px);backdrop-filter:blur(28px)}
+  .menu{flex-shrink:0}
+  .form-step>.button{min-height:48px}
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  header{background:linear-gradient(120deg,#29292c,#141416);border-color:#55555b}
+  .button{background:linear-gradient(165deg,#e5ffa0,#c6f432 48%,#acd020)}
+}
+@media(prefers-reduced-transparency:reduce){
+  header,header nav{background:#161618;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .button{background:linear-gradient(165deg,#e5ffa0,#c6f432);-webkit-backdrop-filter:none;backdrop-filter:none}
+  .final-cta{background:#15170f;-webkit-backdrop-filter:none;backdrop-filter:none}
+}
+@media(prefers-reduced-motion:reduce){.button{transition:none}.button:hover,.button:active{transform:none}}

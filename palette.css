@@ -1,0 +1,67 @@
+/* Reference palette: midnight black / pure white / lime green.
+   Dark surfaces lead; white provides contrast; lime marks primary actions. */
+:root{--midnight:#0b0b0c;--white:#fff;--lime:#c6f432;--green:var(--lime);--red:var(--lime);--muted:#a4a4aa;--line:#2b2b2e;color-scheme:dark}
+body{background:var(--midnight);color:var(--white)}
+::selection{background:var(--lime);color:var(--midnight)}
+header{background:#0b0b0cf2;border-color:#303034}
+.button,.view,.film-play{background:var(--lime);border-color:var(--lime);color:var(--midnight);box-shadow:0 0 24px #c6f43212}
+.button:hover{background:#d8ff65;border-color:#d8ff65;color:var(--midnight)}
+.nexus-hero{background:radial-gradient(ellipse at 50% 65%,#c6f4320e,transparent 64%)}
+.nexus-hero .eyebrow{background:#151611;border-color:#373c25;color:#d8ff7f}
+.nexus-hero h1{color:var(--white)}
+.nexus-hero h1>span{color:var(--lime);background:none;-webkit-text-fill-color:var(--lime)}
+h2>span{color:var(--white)}
+.ambient-ring{border-color:#c6f43220}
+.feature-film{background:radial-gradient(ellipse at 50% 100%,#c6f43225,#111113 75%);border-color:#5c662f;box-shadow:0 0 95px #c6f4320c,0 20px 60px #0008}
+.film-inner em{color:var(--lime)}
+.film-outline{-webkit-text-stroke-color:#c6f43222}
+.floating-creative{background:#151517;border-color:#3a3a3e}
+.floating-note{background:#171719;border-color:#3a3a3e}
+.floating-note .red-dot{background:var(--lime)}
+.ticker{background:#121411;border-color:#34392a;color:#d1d1d4}
+.ticker b{color:var(--lime)}
+.work-section{background:linear-gradient(#0e0e10,#0b0b0c)}
+.work-image{border-color:#38383c}
+.tabs button.active{background:var(--lime);border-color:var(--lime);color:var(--midnight)}
+.video-art,.video-art.alternate{background:radial-gradient(at top right,#c6f43220,#121214 70%);border-color:#3b3f2b}
+.video-art em,.video-art.alternate em{color:var(--lime)}
+.work-cta .text-link,.section-label>span:first-child,.eyebrow{color:var(--lime)}
+.funnel article,.fit-grid article{background:linear-gradient(140deg,#19191b,#101012);border-color:#343438!important}
+.fit-grid article>span,.step,.process article>span{color:var(--lime)}
+.funnel article:last-child .funnel-tag{color:var(--lime)}
+.example-section{background:radial-gradient(ellipse at bottom,#c6f4320b,transparent 80%)}
+.journey-board{background:#141416;border-color:#42452f}
+.journey-cards article{background:#0b0b0c;border-color:#343438}
+.board-head b{border-color:#545d31;color:var(--lime)}
+.journey-cards small{color:#b5b5bb;border-color:#343438}
+.service-list{background:#131315;border-color:#343438}
+.service-list details[open] h3{color:var(--lime)}
+.service-body>div>span{border-color:#3b3b40}
+.process-section{background:radial-gradient(at 50% 0,#c6f4320d,#111113 80%)}
+.process article{border-color:#414145}
+.approach,.faq{background:var(--white);color:var(--midnight);box-shadow:0 0 0 100vmax var(--white);clip-path:inset(0 -100vmax);--muted:#56565d;--line:#d9d9dd}
+.approach h2>span,.faq h2>span{color:#0b0b0c}
+.approach .section-label,.faq .eyebrow{color:#55555b}
+.approach .section-label>span:first-child{color:#45454b}
+.approach .large{color:#17171b}
+.approach .warning strong{color:#17171b}
+.approach .warning>span{color:#657a17}
+.approach .funnel article{background:#f6f6f7;border-color:#dddde0!important}
+.approach .step{background:var(--lime);color:#0b0b0c;padding:5px 8px;border-radius:4px}
+.approach .funnel-tag,.approach .funnel article:last-child .funnel-tag{color:#55555e}
+.faq .text-link{color:#404046}
+.faq .text-link:hover{color:#465b08}
+.questions summary b{color:#566b13}
+.final-cta{background:radial-gradient(ellipse at 50% 0,#c6f43220,transparent 80%);border-color:#5e6834}
+.final-cta h2>span{color:var(--lime)}
+dialog{background:#121214;border-color:#555b37}
+dialog::backdrop{background:#0b0b0ce8}
+dialog .close{background:#303034}
+dialog h2>span{color:var(--white)}
+input:not([type=radio]):not([type=checkbox]),textarea{background:#0b0b0c;border-color:#45454a;color:#fff}
+.choice{border-color:#45454a}
+.choice:has(input:checked){background:#c6f4320b;border-color:var(--lime)}
+.form-progress{color:var(--lime)}
+#form-status{color:#ffaaaa}
+footer{color:#b2b2b8}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
